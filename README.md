@@ -1,8 +1,13 @@
 <div align="center">
-  <h1>Hola, soy Vanesa Hernández 👋</h1>
+  <h1>Hola, soy Vanesa Hernández <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px" alt="Waving hand"></h1>
   
+  <!-- Contador de Visitas -->
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrolladora+Full-Stack;Arquitecta+de+Software;Especialista+en+IA+y+Automatización;Entusiasta+de+la+Ciberseguridad" alt="Typing Animation" />
+    <img src="https://komarev.com/ghpvc/?username=VaneHdz04&label=Visitas+al+perfil&color=06B4FC&style=flat" alt="Visitor Count" />
+  </p>
+
+  <p align="center">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&color=%2306B4FC&size=24&center=true&vCenter=true&pause=1500&width=650&lines=Desarrolladora+Full-Stack;Arquitecta+de+Software;Especialista+en+IA+y+Automatizaci%C3%B3n;Entusiasta+de+la+Ciberseguridad" alt="Typing Animation" />
   </p>
   
   <p>
@@ -20,7 +25,7 @@
   </p>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🚀 Sobre mí
 
@@ -35,7 +40,7 @@ Mi verdadera pasión radica en la intersección entre la ingeniería de software
 - 🔐 **Ciberseguridad Proactiva:** Abordo el desarrollo con una mentalidad orientada a la seguridad, aplicando conocimientos de hacking ético, análisis de tráfico y arquitecturas seguras para crear entornos blindados.
 - 🚀 **Mi Diferenciador:** Combino un pensamiento lógico-estratégico con una profunda disciplina técnica. Lidero proyectos bajo metodologías ágiles, adaptándome rápidamente a nuevos lenguajes y desafíos para entregar productos que realmente marcan la diferencia.
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠️ Lenguajes, Herramientas y Tecnologías
 
@@ -76,7 +81,7 @@ Mi verdadera pasión radica en la intersección entre la ingeniería de software
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 Estadísticas de GitHub
 
