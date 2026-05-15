@@ -2,12 +2,12 @@
   <h1>Hola, soy Vanesa Hernández 👋</h1>
   
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrolladora+Full-Stack;Arquitecta+de+Soluciones+con+IA;Especialista+en+Automatización+%26+DevOps;Apasionada+por+la+Ciberseguridad" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrolladora+Full-Stack;Arquitecta+de+Software;Especialista+en+IA+y+Automatización;Entusiasta+de+la+Ciberseguridad" alt="Typing Animation" />
   </p>
   
   <p>
-    💡 <b>Construyendo el puente entre problemas complejos y soluciones tecnológicas escalables.</b><br>
-    🚀 Transformo la lógica pura en ecosistemas digitales que optimizan procesos, integran IA y potencian negocios.
+    💡 Diseñando arquitecturas inteligentes y desarrollando software escalable de alto rendimiento.<br>
+    🚀 Transformando la complejidad operativa en eficiencia empresarial a través de la automatización y la Inteligencia Artificial.
   </p>
 
   <p align="center">
@@ -22,14 +22,18 @@
 
 ---
 
-## 🚀 El Qué y El Para Qué (Sobre mí)
+## 🚀 Sobre mí
 
-Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora Full-Stack**. Más allá de escribir código, me defino como una arquitecta de soluciones estratégicas. Mi objetivo principal es **eliminar cuellos de botella operativos y reducir errores humanos** a través de la automatización y el desarrollo de software inteligente.
+No solo escribo código; diseño soluciones tecnológicas con un propósito claro: **aportar valor transformador**. Como Ingeniera en Sistemas Computacionales y Desarrolladora Full-Stack, mi enfoque va más allá de la pantalla. Me dedico a entender las profundas necesidades del negocio para orquestar infraestructuras modernas que simplifican tareas críticas, optimizan procesos y reducen el error humano.
 
-- **🎯 Mi Misión (El Para Qué):** Crear herramientas que aporten un valor transformador. Lo hago desarrollando plataformas robustas para que las empresas y los usuarios finales puedan operar con mayor eficiencia, seguridad y velocidad.
-- **🧠 Lo que construyo (El Qué):** Desde aplicaciones móviles de impacto (Flutter) y plataformas de e-commerce sincronizadas en tiempo real, hasta **ecosistemas distribuidos** (Docker, Celery, Redis) que ejecutan modelos de Inteligencia Artificial de forma local (Ollama, Phi-3).
-- **⚡ Cómo lo logro:** Combinando un backend de alto rendimiento (Python, PHP, SQL/NoSQL) con interfaces limpias e intuitivas (React, Tailwind), y orquestando infraestructuras ágiles en la nube y servidores locales.
-- **🛡️ Mi Diferenciador:** La curiosidad técnica integral. Fusiono el desarrollo tradicional con la **Ciberseguridad** (hacking ético, análisis de red) y el ecosistema **IoT** (Arduino, domótica), garantizando que mis proyectos sean tan seguros e innovadores por dentro como funcionales por fuera.
+Mi verdadera pasión radica en la intersección entre la ingeniería de software y la Inteligencia Artificial. Me motiva el desafío de construir desde el núcleo de un sistema distribuido hasta una interfaz de usuario pulida y funcional, garantizando en cada paso la máxima seguridad y un rendimiento excepcional.
+
+### 🎯 Mi Ecosistema de Trabajo
+
+- 🧠 **Inteligencia Artificial Aplicada:** Más allá de consumir APIs, me especializo en integrar y desplegar modelos locales (como Ollama y Phi-3) para dotar de inteligencia real y privacidad a los procesos empresariales.
+- ⚙️ **Arquitectura & Automatización:** Construyo ecosistemas robustos y automatizados (Docker, Celery, Redis, n8n) que operan de forma silenciosa pero poderosa en el backend.
+- 🔐 **Ciberseguridad Proactiva:** Abordo el desarrollo con una mentalidad orientada a la seguridad, aplicando conocimientos de hacking ético, análisis de tráfico y arquitecturas seguras para crear entornos blindados.
+- 🚀 **Mi Diferenciador:** Combino un pensamiento lógico-estratégico con una profunda disciplina técnica. Lidero proyectos bajo metodologías ágiles, adaptándome rápidamente a nuevos lenguajes y desafíos para entregar productos que realmente marcan la diferencia.
 
 ---
 
@@ -40,6 +44,8 @@ Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45" />
   <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="dart" width="45" height="45" />
+  <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="45" height="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45" />
@@ -47,7 +53,7 @@ Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora
   <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="45" height="45" />
 </p>
 
-### ⚙️ Backend & Base de Datos
+### ⚙️ Backend, Base de Datos & APIs
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="45" height="45" />
@@ -55,6 +61,8 @@ Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45" />
   <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="45" height="45" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/insomnia/insomnia-original.svg" alt="insomnia" width="45" height="45" />
 </p>
 
 ### ☁️ DevOps, Infraestructura & IA
@@ -73,6 +81,6 @@ Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_AQUI&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de Vanesa" width="48%" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=TU_USUARIO_AQUI&show_icons=true&theme=tokyonight&locale=es&layout=compact" alt="Lenguajes más usados" width="48%" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=VaneHdz04&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de Vanesa" width="48%" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=VaneHdz04&show_icons=true&theme=tokyonight&locale=es&layout=compact" alt="Lenguajes más usados" width="48%" />
 </div>
