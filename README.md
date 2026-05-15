@@ -2,12 +2,12 @@
   <h1>Hola, soy Vanesa Hernández 👋</h1>
   
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrolladora+Full-Stack;Especialista+en+IA+y+Automatización;Arquitectura+Cloud+%26+DevOps;Entusiasta+de+la+Ciberseguridad" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%2306B4FC&size=24&center=true&vCenter=true&lines=Desarrolladora+Full-Stack;Arquitecta+de+Soluciones+con+IA;Especialista+en+Automatización+%26+DevOps;Apasionada+por+la+Ciberseguridad" alt="Typing Animation" />
   </p>
   
   <p>
-    💡 Transformando ideas complejas en soluciones tecnológicas escalables y de alto rendimiento.<br>
-    🚀 Apasionada por la Inteligencia Artificial, la automatización de procesos y el desarrollo ágil.
+    💡 <b>Construyendo el puente entre problemas complejos y soluciones tecnológicas escalables.</b><br>
+    🚀 Transformo la lógica pura en ecosistemas digitales que optimizan procesos, integran IA y potencian negocios.
   </p>
 
   <p align="center">
@@ -22,14 +22,14 @@
 
 ---
 
-## 🚀 Sobre mí
+## 🚀 El Qué y El Para Qué (Sobre mí)
 
-Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora Full-Stack** con un enfoque analítico y estratégico. Me dedico a simplificar tareas complejas y optimizar la eficiencia empresarial mediante código limpio e infraestructuras robustas.
+Soy estudiante de **Ingeniería en Sistemas Computacionales** y **Desarrolladora Full-Stack**. Más allá de escribir código, me defino como una arquitecta de soluciones estratégicas. Mi objetivo principal es **eliminar cuellos de botella operativos y reducir errores humanos** a través de la automatización y el desarrollo de software inteligente.
 
-- 🎓 **Enfoque actual:** Integración de modelos de Inteligencia Artificial (Gemini, Ollama), despliegue local y arquitecturas distribuidas.
-- 💻 **Experiencia:** Creación de aplicaciones web/móviles a medida, ecosistemas e-commerce, chatbots automatizados (N8N) y laboratorios de hacking ético.
-- ⚙️ **Filosofía:** Liderazgo, disciplina, lealtad institucional y adaptabilidad bajo metodologías ágiles (Scrum, Kanban).
-- 🔐 **Intereses:** Ciberseguridad (Sniffing, Redes), Internet de las Cosas (IoT con Arduino/Raspberry Pi) y Diseño UI/UX.
+- **🎯 Mi Misión (El Para Qué):** Crear herramientas que aporten un valor transformador. Lo hago desarrollando plataformas robustas para que las empresas y los usuarios finales puedan operar con mayor eficiencia, seguridad y velocidad.
+- **🧠 Lo que construyo (El Qué):** Desde aplicaciones móviles de impacto (Flutter) y plataformas de e-commerce sincronizadas en tiempo real, hasta **ecosistemas distribuidos** (Docker, Celery, Redis) que ejecutan modelos de Inteligencia Artificial de forma local (Ollama, Phi-3).
+- **⚡ Cómo lo logro:** Combinando un backend de alto rendimiento (Python, PHP, SQL/NoSQL) con interfaces limpias e intuitivas (React, Tailwind), y orquestando infraestructuras ágiles en la nube y servidores locales.
+- **🛡️ Mi Diferenciador:** La curiosidad técnica integral. Fusiono el desarrollo tradicional con la **Ciberseguridad** (hacking ético, análisis de red) y el ecosistema **IoT** (Arduino, domótica), garantizando que mis proyectos sean tan seguros e innovadores por dentro como funcionales por fuera.
 
 ---
 
